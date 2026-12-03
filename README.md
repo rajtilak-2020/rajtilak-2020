@@ -35,9 +35,9 @@ const krajtilak = {
 ## ⌨️ My Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-506%20hrs%2012%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-508%20hrs%2027%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-185%20hrs%2016%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-187%20hrs%2029%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-15-blue?style=flat)
 
@@ -82,43 +82,40 @@ Sunday                   755 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-Text                     3 hrs 15 mins       ██████████████████░░░░░░░   70.08 % 
-TypeScript               1 hr 8 mins         ██████░░░░░░░░░░░░░░░░░░░   24.47 % 
-Other                    11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
-Bash                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Text                     3 hrs 38 mins       ██████████████░░░░░░░░░░░   55.77 % 
+TypeScript               2 hrs 49 mins       ███████████░░░░░░░░░░░░░░   43.28 % 
+Bash                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+CSV                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 18 mins       ███████████████████████░░   92.72 % 
-Antigravity CLI          20 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.28 % 
+VS Code                  5 hrs 10 mins       ████████████████████░░░░░   79.21 % 
+Antigravity CLI          1 hr 21 mins        █████░░░░░░░░░░░░░░░░░░░░   20.79 % 
 
 🐱‍💻 Projects: 
-APM-Organics_E-Commerce  4 hrs 27 mins       ████████████████████████░   95.82 % 
-APM Products             11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.18 % 
+APM-Organics_E-Commerce  6 hrs 31 mins       █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Windows                  4 hrs 38 mins       █████████████████████████   100.00 % 
+Windows                  6 hrs 31 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 30 mins (75.53%)
+⏱ AI Coding Time: 5 hrs 36 mins (85.95%)
 
-✍️ 0 lines written by AI, 12 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 17 lines written by hand (0.0% AI-written)
 
-🔤 40,720 Input Tokens, 259 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $0.13 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 56 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🧠 3 AI Sessions, 89 AI Prompts
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 220 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
+📝 Concise Prompter — average 210 characters per prompt
+🔁 Iterative Prompter — average 30 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -139,7 +136,7 @@ Vue                      4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/rajtilak-2020/rajtilak-2020/main/assets/bar_graph.png)
 
 
- Last Updated on 02/12/2026 15:18:00 UTC
+ Last Updated on 03/12/2026 19:50:34 UTC
 <!--END_SECTION:waka-->
 
 
