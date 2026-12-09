@@ -35,13 +35,13 @@ const krajtilak = {
 ## ⌨️ My Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-511%20hrs%2015%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-511%20hrs%2047%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-190%20hrs-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-190%20hrs%2049%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-17-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-14-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.01%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-3.42%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
@@ -58,21 +58,21 @@ const krajtilak = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                724 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.71 % 
-🌆 Daytime                1400 commits        █████████░░░░░░░░░░░░░░░░   34.25 % 
-🌃 Evening                1383 commits        ████████░░░░░░░░░░░░░░░░░   33.84 % 
-🌙 Night                  580 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.19 % 
+🌞 Morning                630 commits         █████░░░░░░░░░░░░░░░░░░░░   18.05 % 
+🌆 Daytime                1226 commits        █████████░░░░░░░░░░░░░░░░   35.13 % 
+🌃 Evening                1233 commits        █████████░░░░░░░░░░░░░░░░   35.33 % 
+🌙 Night                  401 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.49 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   564 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.80 % 
-Tuesday                  532 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.02 % 
-Wednesday                450 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.01 % 
-Thursday                 551 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.48 % 
-Friday                   723 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.69 % 
-Saturday                 512 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.53 % 
-Sunday                   755 commits         █████░░░░░░░░░░░░░░░░░░░░   18.47 % 
+Monday                   467 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.38 % 
+Tuesday                  458 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.12 % 
+Wednesday                335 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.60 % 
+Thursday                 466 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.35 % 
+Friday                   637 commits         █████░░░░░░░░░░░░░░░░░░░░   18.25 % 
+Saturday                 442 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.66 % 
+Sunday                   685 commits         █████░░░░░░░░░░░░░░░░░░░░   19.63 % 
 ```
 
 
@@ -82,45 +82,45 @@ Sunday                   755 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               3 hrs 21 mins       ██████████████░░░░░░░░░░░   57.02 % 
-Text                     2 hrs 12 mins       █████████░░░░░░░░░░░░░░░░   37.60 % 
-Other                    18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
-CSV                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+TypeScript               2 hrs 39 mins       ██████████████████░░░░░░░   72.89 % 
+Text                     40 mins             █████░░░░░░░░░░░░░░░░░░░░   18.41 % 
+Other                    18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.63 % 
+CSV                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-VS Code                  3 hrs 43 mins       ████████████████░░░░░░░░░   63.21 % 
-Antigravity CLI          1 hr 27 mins        ██████░░░░░░░░░░░░░░░░░░░   24.89 % 
-Zed                      42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+VS Code                  1 hr 44 mins        ████████████░░░░░░░░░░░░░   47.77 % 
+Antigravity CLI          1 hr 12 mins        ████████░░░░░░░░░░░░░░░░░   32.98 % 
+Zed                      42 mins             █████░░░░░░░░░░░░░░░░░░░░   19.25 % 
 
 🐱‍💻 Projects: 
-APM-Organics_E-Commerce  5 hrs 2 mins        █████████████████████░░░░   85.61 % 
-SSU-Innovation           42 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
-K Rajtilak               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.49 % 
+APM-Organics_E-Commerce  2 hrs 47 mins       ███████████████████░░░░░░   76.73 % 
+SSU-Innovation           42 mins             █████░░░░░░░░░░░░░░░░░░░░   19.25 % 
+K Rajtilak               8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.02 % 
 
 💻 Operating System: 
-Windows                  5 hrs 53 mins       █████████████████████████   100.00 % 
+Windows                  3 hrs 38 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 5 hrs 33 mins (94.2%)
+⏱ AI Coding Time: 3 hrs 20 mins (91.46%)
 
-✍️ 0 lines written by AI, 12 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 5 lines written by hand (0.0% AI-written)
 
 🔤 175,948 Input Tokens, 17,352 Output Tokens
 
 💵 $0.39 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 89 AI Prompts
+🧠 4 AI Sessions, 51 AI Prompts
 
 Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 194 characters per prompt
-🔁 Iterative Prompter — average 18 prompts per session
+📝 Concise Prompter — average 192 characters per prompt
+🔁 Iterative Prompter — average 13 prompts per session
 🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
@@ -141,7 +141,7 @@ Vue                      4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/rajtilak-2020/rajtilak-2020/main/assets/bar_graph.png)
 
 
- Last Updated on 08/12/2026 06:13:39 UTC
+ Last Updated on 09/12/2026 03:54:11 UTC
 <!--END_SECTION:waka-->
 
 
