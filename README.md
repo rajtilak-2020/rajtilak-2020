@@ -35,11 +35,11 @@ const krajtilak = {
 ## ⌨️ My Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-515%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-516%20hrs-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-194%20hrs%2015%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-194%20hrs%2032%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-14-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-12-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-4.01%20million%20lines%20of%20code-blue?style=flat)
 
@@ -88,9 +88,9 @@ Other                    36 mins             ███░░░░░░░░�
 JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 3 mins        ███████████████████░░░░░░   75.62 % 
+VS Code                  4 hrs 3 mins        ███████████████████░░░░░░   75.42 % 
 Zed                      51 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
-Antigravity CLI          26 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.31 % 
+Antigravity CLI          27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.51 % 
 
 🐱‍💻 Projects: 
 Portfolio-V5             3 hrs 24 mins       ████████████████░░░░░░░░░   63.56 % 
@@ -110,9 +110,9 @@ Windows                  5 hrs 22 mins       ███████████�
 
 ✍️ 0 lines written by AI, 34 lines written by hand (0.0% AI-written)
 
-🔤 389,011 Input Tokens, 27,408 Output Tokens
+🔤 506,891 Input Tokens, 37,605 Output Tokens
 
-💵 $0.79 Estimated AI Cost This Week
+💵 $1.04 Estimated AI Cost This Week
 
 🧠 7 AI Sessions, 70 AI Prompts
 
@@ -142,7 +142,7 @@ Vue                      4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/rajtilak-2020/rajtilak-2020/main/assets/bar_graph.png)
 
 
- Last Updated on 11/12/2026 09:23:49 UTC
+ Last Updated on 12/12/2026 09:54:02 UTC
 <!--END_SECTION:waka-->
 
 
