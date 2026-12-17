@@ -82,46 +82,39 @@ Sunday                   808 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JavaScript               3 hrs 9 mins        █████████████████░░░░░░░░   69.76 % 
-TypeScript               1 hr 4 mins         ██████░░░░░░░░░░░░░░░░░░░   23.63 % 
-Other                    17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 % 
+JavaScript               21 mins             █████████████████░░░░░░░░   69.06 % 
+TypeScript               9 mins              ████████░░░░░░░░░░░░░░░░░   30.94 % 
 
 🔥 Editors: 
-VS Code                  4 hrs 3 mins        ██████████████████████░░░   89.55 % 
-Antigravity CLI          18 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
-Zed                      9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.58 % 
+VS Code                  28 mins             ████████████████████████░   94.10 % 
+Antigravity CLI          1 min               █░░░░░░░░░░░░░░░░░░░░░░░░   05.90 % 
 
 🐱‍💻 Projects: 
-Portfolio-V5             3 hrs 24 mins       ███████████████████░░░░░░   75.48 % 
-GreenAI-2027             47 mins             ████░░░░░░░░░░░░░░░░░░░░░   17.33 % 
-minecraft                17 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.54 % 
-SSU-Innovation           1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.65 % 
+Portfolio-V5             21 mins             █████████████████░░░░░░░░   69.64 % 
+GreenAI-2027             9 mins              ████████░░░░░░░░░░░░░░░░░   30.36 % 
 
 💻 Operating System: 
-Windows                  4 hrs 31 mins       █████████████████████████   100.00 % 
+Windows                  30 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 43 mins (82.27%)
+⏱ AI Coding Time: 17 mins (57.01%)
 
-✍️ 0 lines written by AI, 34 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
 
-🔤 213,063 Input Tokens, 10,056 Output Tokens
+🔤 0 Input Tokens, 0 Output Tokens
 
-💵 $0.40 Estimated AI Cost This Week
+💵 $0.00 Estimated AI Cost This Week
 
-🧠 4 AI Sessions, 62 AI Prompts
-
-Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+🧠 1 AI Sessions, 7 AI Prompts
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
-📝 Concise Prompter — average 172 characters per prompt
-🔁 Iterative Prompter — average 16 prompts per session
-🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📝 Concise Prompter — average 55 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -141,7 +134,7 @@ Vue                      4 repos             █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/rajtilak-2020/rajtilak-2020/main/assets/bar_graph.png)
 
 
- Last Updated on 16/12/2026 08:50:19 UTC
+ Last Updated on 17/12/2026 00:29:39 UTC
 <!--END_SECTION:waka-->
 
 
