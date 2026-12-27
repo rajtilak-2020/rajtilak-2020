@@ -35,9 +35,9 @@ const krajtilak = {
 ## ⌨️ My Coding Stats
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-517%20hrs%2022%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-520%20hrs%2011%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-195%20hrs%2032%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-197%20hrs%2032%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -47,7 +47,7 @@ const krajtilak = {
 
 > 📦 4.9 MB Used in GitHub's Storage 
  > 
-> 🏆 1,039 Contributions in the Year 2026
+> 🏆 1,043 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -58,21 +58,21 @@ const krajtilak = {
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                762 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.34 % 
-🌆 Daytime                1495 commits        █████████░░░░░░░░░░░░░░░░   34.02 % 
-🌃 Evening                1532 commits        █████████░░░░░░░░░░░░░░░░   34.87 % 
-🌙 Night                  605 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.77 % 
+🌞 Morning                762 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.33 % 
+🌆 Daytime                1495 commits        ████████░░░░░░░░░░░░░░░░░   33.99 % 
+🌃 Evening                1536 commits        █████████░░░░░░░░░░░░░░░░   34.92 % 
+🌙 Night                  605 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.76 % 
 ```
 📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   594 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
-Tuesday                  566 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.88 % 
-Wednesday                462 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.51 % 
-Thursday                 597 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
-Friday                   770 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.52 % 
-Saturday                 544 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
-Sunday                   861 commits         █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
+Monday                   594 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.51 % 
+Tuesday                  566 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.87 % 
+Wednesday                462 commits         ███░░░░░░░░░░░░░░░░░░░░░░   10.50 % 
+Thursday                 597 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.57 % 
+Friday                   770 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
+Saturday                 544 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Sunday                   865 commits         █████░░░░░░░░░░░░░░░░░░░░   19.67 % 
 ```
 
 
@@ -82,28 +82,47 @@ Sunday                   861 commits         █████░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-TypeScript               10 mins             ██████████████░░░░░░░░░░░   56.12 % 
-JavaScript               4 mins              ██████░░░░░░░░░░░░░░░░░░░   22.41 % 
-Text                     3 mins              █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
-C++                      0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+TypeScript               4 hrs 23 mins       ████████████████░░░░░░░░░   64.16 % 
+JavaScript               1 hr 58 mins        ███████░░░░░░░░░░░░░░░░░░   28.86 % 
+Markdown                 16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
+YAML                     7 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.79 % 
+Text                     3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
 
 🔥 Editors: 
-VS Code                  19 mins             █████████████████████████   100.00 % 
+VS Code                  4 hrs 25 mins       ████████████████░░░░░░░░░   64.63 % 
+Antigravity CLI          2 hrs 25 mins       █████████░░░░░░░░░░░░░░░░   35.37 % 
 
 🐱‍💻 Projects: 
-SSU-Innovation           10 mins             ██████████████░░░░░░░░░░░   54.88 % 
-Portfolio-V5             4 mins              ██████░░░░░░░░░░░░░░░░░░░   23.65 % 
-PulseOTA v2              3 mins              █████░░░░░░░░░░░░░░░░░░░░   18.51 % 
-PulseOTA                 0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   02.95 % 
+KRT-Portfolio            5 hrs 36 mins       ████████████████████░░░░░   81.73 % 
+Portfolio-V5             51 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
+SSU-Innovation           10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+rajtilak-2020            8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.17 % 
+PulseOTA v2              3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
 
 💻 Operating System: 
-Windows                  19 mins             █████████████████████████   100.00 % 
+Windows                  6 hrs 51 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 5 hrs 33 mins (81.01%)
+
+✍️ 0 lines written by AI, 22 lines written by hand (0.0% AI-written)
+
+🔤 113,175 Input Tokens, 1,264 Output Tokens
+
+💵 $0.18 Estimated AI Cost This Week
+
+🧠 3 AI Sessions, 129 AI Prompts
+
+Gemini                   0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 134 characters per prompt
+🔁 Iterative Prompter — average 43 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in TypeScript** 
@@ -123,7 +142,7 @@ MDX                      1 repo              ░░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/rajtilak-2020/rajtilak-2020/main/assets/bar_graph.png)
 
 
- Last Updated on 26/12/2026 22:16:31 UTC
+ Last Updated on 27/12/2026 22:36:31 UTC
 <!--END_SECTION:waka-->
 
 
